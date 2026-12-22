@@ -11,6 +11,9 @@
 | **DX-CP32** | [Download (RAR)](https://github.com/DX-SMART/Beacon/releases/download/DX-CP32/DX-CP32.Development.User.Information.rar) |
 | **DX-CP34** | [Download (RAR)](https://github.com/DX-SMART/Beacon/releases/download/DX-CP34/DX-CP34.Information.Package.rar) |
 | **DX-CP35** | [Download (RAR)](https://github.com/DX-SMART/Beacon/releases/download/DX-CP35/DX-CP35.Development.User.Information.rar) |
+| **DX-CP39** | [Download (RAR)](https://github.com/DX-SMART/Beacon/releases/download/DX-CP39/DX-CP39.Documentation.rar) |
+
+
 
 --- 
 
